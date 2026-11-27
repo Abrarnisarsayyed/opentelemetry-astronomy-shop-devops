@@ -13,7 +13,7 @@
 
 This hands-on Cloud and DevOps project demonstrates the end-to-end deployment of the OpenTelemetry Astronomy Shop, a distributed microservices-based e-commerce application, on Amazon Elastic Kubernetes Service (EKS).
 
-The project focuses on infrastructure automation using Terraform, containerization using Docker, container orchestration using Kubernetes, CI/CD automation using GitHub Actions, GitOps-based continuous delivery using Argo CD, and monitoring using Prometheus and Grafana.
+The project focuses on infrastructure automation using Terraform, containerization using Docker, container orchestration using Kubernetes, CI/CD automation using  GitHub Actions, GitOps-based continuous delivery using Argo CD, and monitoring using Prometheus and Grafana.
 
 ### Key Implementations
 
@@ -29,3 +29,17 @@ The project focuses on infrastructure automation using Terraform, containerizati
 This project is based on the open-source OpenTelemetry Demo application and a guided DevOps implementation, with a focus on practical cloud infrastructure, deployment automation, monitoring, and troubleshooting.
 
 --- 
+## Application Architecture
+
+The OpenTelemetry Astronomy Shop is a distributed microservices-based application consisting of services written in multiple programming languages. These services communicate using HTTP and gRPC to perform various e-commerce operations.
+
+The following diagram illustrates the application architecture and inter-service communication.
+
+<img width="1182" height="742" alt="Screenshot 2026-11-27 173115" src="https://github.com/user-attachments/assets/18b195bc-d504-4246-b131-ff988f96aebd" />
+
+
+*Source: [Official OpenTelemetry Demo Architecture](https://opentelemetry.io/docs/demo/architecture/)*
+
+---
+
+
